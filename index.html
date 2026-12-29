@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Pilot Inventory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar" aria-label="Sidebar navigation">
+      <div class="brand">Stock Pilot</div>
+      <nav class="nav-list">
+        <a href="#activity" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Products</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#stores" class="nav-link">Stores</a>
+        <a href="#sales" class="nav-link">Finances</a>
+        <a href="#stock" class="nav-link">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button type="button" class="side-btn">Add product</button>
+        <button type="button" class="side-btn muted">Log out</button>
+      </div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">Inventory</h1>
+          <label class="sr-only" for="search-input">Search inventory</label>
+          <input id="search-input" class="search-input" type="search" placeholder="Search" />
+        </div>
+        <div class="topbar-actions" aria-hidden="true">
+          <span class="icon-dot"></span>
+          <span class="icon-dot"></span>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="activity" class="panel" aria-labelledby="activity-heading">
+          <h2 id="activity-heading" class="section-title">Recent activity</h2>
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <p class="kpi-value">741</p>
+              <p class="kpi-label">New items</p>
+            </article>
+            <article class="kpi-card">
+              <p class="kpi-value">123</p>
+              <p class="kpi-label">New orders</p>
+            </article>
+            <article class="kpi-card">
+              <p class="kpi-value">12</p>
+              <p class="kpi-label">Refunds</p>
+            </article>
+            <article class="kpi-card">
+              <p class="kpi-value">1</p>
+              <p class="kpi-label">Message</p>
+            </article>
+            <article class="kpi-card">
+              <p class="kpi-value">4</p>
+              <p class="kpi-label">Groups</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panels-grid">
+          <article id="sales" class="panel">
+            <h2 class="section-title">Sales</h2>
+            <div class="bar-chart" role="img" aria-label="Sales bar chart">
+              <div class="bar-col">
+                <div class="bar" style="--h: 55%;"></div>
+                <span>Confirmed</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar" style="--h: 85%;"></div>
+                <span>Packed</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar" style="--h: 35%;"></div>
+                <span>Refunded</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar" style="--h: 95%;"></div>
+                <span>Shipped</span>
+              </div>
+            </div>
+          </article>
+
+          <article id="categories" class="panel">
+            <h2 class="section-title">Top item categories</h2>
+            <div class="category-grid">
+              <div class="cat-tile">Apparel</div>
+              <div class="cat-tile">Footwear</div>
+              <div class="cat-tile">Bags</div>
+              <div class="cat-tile">Accessories</div>
+              <div class="cat-tile">Home</div>
+              <div class="cat-tile">Gear</div>
+            </div>
+          </article>
+
+          <article id="stock" class="panel">
+            <h2 class="section-title">Stock numbers</h2>
+            <ul class="stat-list">
+              <li><span>Low stock items</span><strong>12</strong></li>
+              <li><span>Item categories</span><strong>6</strong></li>
+              <li><span>Refunded items</span><strong>4</strong></li>
+            </ul>
+          </article>
+
+          <article id="stores" class="panel">
+            <h2 class="section-title">Stores list</h2>
+            <ul class="stat-list">
+              <li><span>Downtown Hub</span><strong>240 items</strong></li>
+              <li><span>Northside Branch</span><strong>185 items</strong></li>
+              <li><span>Westgate Depot</span><strong>316 items</strong></li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
